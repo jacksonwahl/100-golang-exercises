@@ -7,7 +7,7 @@ const h = 30
 
 // Ex006 calculates Q based on C=50 and H=50
 // Formula used: Q = Square root of [(2 * C * D)/H]
-func Ex006(d []int) []int {
+func Ex006Stub(d []int) []int {
 	var s = make([]int, len(d))
 
 	for i, num := range d {

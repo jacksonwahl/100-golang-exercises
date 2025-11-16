@@ -5,7 +5,7 @@ import "strings"
 // Ex008 takes two numbers and generate a slice
 // Input: without,hello,bag,world
 // Output: bag,hello,without,world
-func Ex008(input string) string {
+func Ex008Stub(input string) string {
 
 	output := ""
 

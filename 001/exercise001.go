@@ -15,7 +15,7 @@ import (
 func main() {
 	fmt.Println("Exercise 001")
 
-	res := Ex001(2000, 3200)
+	res := Ex001Attempt(2000, 3200)
 
 	fmt.Println(res)
 

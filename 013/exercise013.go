@@ -6,7 +6,7 @@ import (
 )
 
 // Ex013 run over two numbers
-func Ex013(input string) string {
+func Ex013Stub(input string) string {
 
 	var digits int = 0
 	var letters int = 0

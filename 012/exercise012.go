@@ -7,7 +7,7 @@ import (
 )
 
 // Ex012 run over two numbers
-func Ex012(start, end int) string {
+func Ex012Stub(start, end int) string {
 
 	values := []string{}
 

@@ -29,7 +29,7 @@ func main() {
 }
 
 // Ex003 returns a map with numbers are their squared values
-func Ex003(n int) map[int]int {
+func Ex003Stub(n int) map[int]int {
 	// create a map with the size of n
 	var numbers = make(map[int]int, n)
 

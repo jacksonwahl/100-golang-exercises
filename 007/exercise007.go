@@ -3,7 +3,7 @@ package main
 // Ex007 takes two numbers and generate a slice
 // Then, the output of the program should be:
 // [[0, 0, 0, 0, 0], [0, 1, 2, 3, 4], [0, 2, 4, 6, 8]]
-func Ex007(x, y int) [][]int {
+func Ex007Stub(x, y int) [][]int {
 
 	slice := [][]int{}
 

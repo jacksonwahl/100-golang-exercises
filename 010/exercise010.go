@@ -7,7 +7,7 @@ import (
 
 // Ex010 accepts a String separated by whitespace.
 // input gets sorted and duplicates are removed
-func Ex010(input string) string {
+func Ex010Stub(input string) string {
 
 	// make a map and split the input string
 	m := make(map[string]bool)

@@ -37,7 +37,7 @@ func main() {
 // Ex002 returns a factorial of input
 // if input == 0 returns 1 as per definition
 // if input < 0 returns 0 and an error
-func Ex002(input int) (uint64, error) {
+func Ex002Ans(input int) (uint64, error) {
 	// uint64 because it can get big
 	var factorial uint64 = 1
 

@@ -6,7 +6,7 @@ import (
 )
 
 // Ex004 takes a string of comma-separated numbers and returns a slice of int
-func Ex004(input string) []int {
+func Ex004stub(input string) []int {
 	// create a map with the size of n
 	numbers := strings.Split(input, ",")
 

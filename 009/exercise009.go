@@ -3,7 +3,7 @@ package main
 import "strings"
 
 // Ex009 convert input to upper case
-func Ex009(input []string) []string {
+func Ex00Stub(input []string) []string {
 
 	output := []string{}
 
